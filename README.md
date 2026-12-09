@@ -1,13 +1,11 @@
 # Iman I AbuMuammar — Portfolio
 
-Personal portfolio website showcasing selected projects, education, and experience in Data Science and Artificial Intelligence.
+Personal portfolio for Data Science and Artificial Intelligence, with project details, reports, certificates, and a cropped portrait.
 
-- Live portfolio: https://iman-portfolio.imaginativehome1.chatgpt.site
+- Current live portfolio: https://iman-portfolio.imaginativehome1.chatgpt.site
 - Smart Text Analyzer demo: https://smart-text-analyzer-1yw.pages.dev/
 - LinkedIn: https://www.linkedin.com/in/imanabumuammar/
 
-## Source and updates
+## Site files
 
-The HTML, CSS, and project detail pages are in `dist/`. The live website is hosted separately on ChatGPT Sites, so commits to this repository do not automatically update the live site.
-
-The profile photo, institution logos, and certificate PDFs remain on the live site and are not copied into this repository. Use the live portfolio link above for the complete version.
+The complete static site is prepared in `docs/`, including project pages, report copies, certificates, and supporting files. The GitHub repository remains private. GitHub Pages is currently unavailable for this repository unless the plan is upgraded or the repository is made public.
