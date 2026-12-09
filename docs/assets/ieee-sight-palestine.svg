@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 125" role="img" aria-labelledby="title desc">
+  <title id="title">IEEE SIGHT Palestine Subsection</title>
+  <desc id="desc">IEEE SIGHT brand mark with Palestine Subsection identifier</desc>
+  <text x="8" y="38" fill="#00629B" font-family="Arial, sans-serif" font-size="31" font-weight="700">IEEE</text>
+  <text x="92" y="38" fill="#F58220" font-family="Arial, sans-serif" font-size="31" font-weight="500">SIGHT</text>
+  <path d="M8 48H335" stroke="#00629B" stroke-width="2"/>
+  <text x="8" y="68" fill="#F58220" font-family="Arial, sans-serif" font-size="10">SPECIAL INTEREST GROUP ON HUMANITARIAN TECHNOLOGY</text>
+  <path d="M8 79H350L338 115H8Z" fill="#F58220"/>
+  <text x="19" y="103" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing=".4">PALESTINE SUBSECTION</text>
+</svg>
